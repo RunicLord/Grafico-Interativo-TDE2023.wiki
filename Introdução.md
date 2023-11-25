@@ -1,0 +1,1 @@
+Esse repositório foi criado em função de demonstrar o uso de Gráficos interativos em um aplicativo, em nosso caso, uma interface web feita a partir da biblioteca da linguagem de programação Python, StreamLit.
